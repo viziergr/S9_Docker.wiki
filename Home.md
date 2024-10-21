@@ -9,3 +9,4 @@ docker rm $(docker ps -aq) -> Supprimer toutes les instances de Docker en foncti
 
 docker run -it <image> -> Lancer l'image (docker run -it alpine:3.20 par exemple nous lance le terminal alpine)
 
+apk add <pkg> -> Ajouter un paquet
